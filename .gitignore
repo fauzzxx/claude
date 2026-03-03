@@ -1,0 +1,10 @@
+.env
+.env.local
+uploads/
+backend/.venv/
+frontend/node_modules/
+frontend/.next/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
